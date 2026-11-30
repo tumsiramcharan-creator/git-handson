@@ -1,6 +1,6 @@
 int main()
 {
-	printf(;"Enter the choice:\n")
+	printf("Enter the choice:\n")
 	Push()
 	Pop()
 	Display()
